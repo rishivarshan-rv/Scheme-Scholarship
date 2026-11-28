@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scholarship Eligibility Finder</title>
+  <link rel="stylesheet" href="scheme.css">
+</head>
+<body>
+  <div class="box">
+    <h1>Scholarship Eligibility Finder</h1>
+    <p>Check which government scholarships you can apply for</p>
+
+    <h2>Enter Your Details</h2>
+    <div class="card">
+      <form onsubmit="return checkEligibility()">
+        Student Name: <input type="text" id="sname" required><br>
+        Gender:
+        <select id="gender">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select><br>
+        Category:
+        <select id="category">
+          <option value="General">General</option>
+          <option value="OBC">OBC</option>
+          <option value="SC">SC</option>
+          <option value="ST">ST</option>
+        </select><br>
+        Course Level:
+        <select id="level">
+          <option value="school">School (Class 9-12)</option>
+          <option value="ug">UG (Degree)</option>
+          <option value="pg">PG (Masters)</option>
+        </select><br>
+        Family Income per year (Rs.): <input type="number" id="income" required><br>
+        Last exam marks (%): <input type="number" id="marks" required><br>
+        <button type="submit">Check Eligibility</button>
+        <button type="reset">Reset</button>
+      </form>
+    </div>
+
+    <h2>Your Result</h2>
+    <div class="card">
+      <div id="result">Fill the form and click Check Eligibility.</div>
+    </div>
+
+    <h2>Scholarships Checked</h2>
+    <table border="2">
+      <thead>
+        <tr>
+          <th>Scholarship</th>
+          <th>Who can apply</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Merit Scholarship</td>
+          <td>Marks 75% or more, income up to Rs. 8,00,000</td>
+        </tr>
+        <tr>
+          <td>SC/ST Scholarship</td>
+          <td>SC or ST category, income up to Rs. 2,50,000</td>
+        </tr>
+        <tr>
+          <td>OBC Scholarship</td>
+          <td>OBC category, income up to Rs. 1,50,000</td>
+        </tr>
+        <tr>
+          <td>Girls Higher Education Scholarship</td>
+          <td>Female, UG or PG, income up to Rs. 6,00,000</td>
+        </tr>
+        <tr>
+          <td>Means-cum-Merit Scholarship</td>
+          <td>Marks 80% or more, income up to Rs. 4,50,000</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Documents Usually Needed</h2>
+    <ol>
+      <li>Income certificate</li>
+      <li>Community certificate</li>
+      <li>Last marksheet</li>
+      <li>Aadhaar card</li>
+      <li>Bank passbook</li>
+    </ol>
+
+    <p class="small">Demo rules only. Always check the official National Scholarship Portal and your state portal for the real, current rules.</p>
+    <p class="small">Copyrights@2026</p>
+  </div>
+  <script src="scheme.js"></script>
+</body>
+</html>
